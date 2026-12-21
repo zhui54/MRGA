@@ -1,0 +1,30 @@
+Fit (x in %): 296.149 -2.226 x, R2=0.999948, crossover=66.33%
+Ideal crossover: 67.14%
+A      6/6  74.614..75.009 MHz  p0r1: 2977 CLS (68.9%), 0.066 ns
+B      4/6  70.979..74.570 MHz  p0r1: 3728 CLS (86.3%), -0.398 ns
+D      0/6  68.611..69.956 MHz  p0r1: 3682 CLS (85.2%), -0.914 ns
+E      0/6  43.575..47.876 MHz  p0r1: 4057 CLS (93.9%), -8.197 ns
+F      0/6  74.821..93.270 MHz  p0r1: 3855 CLS (89.2%), -6.482 ns
+C_v2   6/6  74.254..74.674 MHz  p0r1: 3751 CLS (86.8%), 0.077 ns
+R5_v2  5/6  73.688..75.696 MHz  p1r1: 3996 CLS (92.5%), 0.257 ns
+Ablation setup failures: [('abl3', '20')]
+Simulation: 63,274,440 checked products, 22 matching hash pairs per width
+W1 B: 148.263 MMul/s (simulation)
+W1 C: 296.053 MMul/s (simulation)
+W1 D: 296.053 MMul/s (simulation)
+Static C S3: 179.008 MMul/s, 20.54% above one-block ceiling
+rtl 1: 187.072 MMul/s, 99.9998076% idle reclaimed, 4/4 archived signatures agree
+board 1: 179.734 MMul/s, 99.9999994% idle reclaimed, 4/4 archived signatures agree
+board 2: 179.973 MMul/s, 99.9999994% idle reclaimed, 4/4 archived signatures agree
+board 3: 179.686 MMul/s, 99.9999994% idle reclaimed, 4/4 archived signatures agree
+A: 1070.5 mW
+B: 1260.5 mW
+R5_idle: 1295.0 mW
+R5_S3: 1191.4 mW
+Board mean: 179.798 MMul/s, 150.9 MMul/s/W
+floor: 96 outliers, peak=0.00135019
+rne: 14 outliers, peak=0.001271
+rne1: 4 outliers, peak=0.000481758
+rne2: 0 outliers, peak=0.000249711
+rne3: 0 outliers, peak=0.000134795
+PASS: archived data checks and host rounding experiment
