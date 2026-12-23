@@ -1,4 +1,6 @@
-# MRGA | Experimental results and offline analysis
+# MRGA: Multiplier Reuse via Gap Allocation
+
+MRGA assigns idle cycles on the renderer’s multipliers to independent background tasks while preserving the pixel rate.
 
 Companion data for **MRGA: Sharing DSP Blocks in Fixed-Rate FPGA Pipelines Through Cycle Stealing**.
 

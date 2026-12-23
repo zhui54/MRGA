@@ -1,4 +1,8 @@
-# MRGA 实验数据与离线复算
+# MRGA：基于空闲时隙分配的乘法器复用
+
+MRGA（Multiplier Reuse via Gap Allocation）将渲染器中乘法器的空闲时隙分配给独立的后台任务，保持像素输出节拍不变。
+
+## 实验数据与离线复算
 
 在本目录使用 Python 3.10 或更高版本运行 `python -B reproduce.py`，无需联网或开发板。正常结果见 [expected.txt](expected.txt)。如需绘图，可安装 `python -m pip install -r requirements.txt` 后运行 `python -B plot.py`，四张图保存在 output 目录。
 
